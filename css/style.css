@@ -191,6 +191,9 @@ p { margin: 0 0 1em; }
   color: var(--text-muted); font-size: .8rem; text-align: center;
 }
 .screenshots .shot img { width: 100%; height: 100%; object-fit: cover; border-radius: 20px; }
+.screenshots.landscape .shot { width: 420px; aspect-ratio: auto; border-radius: 14px; }
+.screenshots.landscape .shot img { height: auto; border-radius: 14px; }
+@media (max-width: 640px) { .screenshots.landscape .shot { width: 300px; } }
 .feature-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 16px; }
 .feature-list li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 18px; }
 .feature-list li strong { color: var(--primary); display: block; margin-bottom: 4px; }
